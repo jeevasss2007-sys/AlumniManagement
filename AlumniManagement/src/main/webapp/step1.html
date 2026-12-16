@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alumni Details</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #e8eef5;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 20px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Alumni Details</h2>
+
+    <form action="Step1Servlet" method="post">
+
+        <label>Alumni Name:</label>
+
+        <input type="text"
+               name="alumniName"
+               placeholder="Enter alumni name"
+               required>
+
+        <label>Company Name:</label>
+
+        <input type="text"
+               name="company"
+               placeholder="Enter company name"
+               required>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</div>
+
+</body>
+</html>

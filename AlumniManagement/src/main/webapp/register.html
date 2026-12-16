@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Alumni Registration</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #e8eef5;
+        }
+
+        .container {
+            width: 450px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Alumni Registration Form</h2>
+
+    <form action="RegisterServlet" method="post">
+
+        <!-- Alumni Name -->
+
+        <label>Alumni Name:</label>
+
+        <input type="text"
+               name="alumniName"
+               placeholder="Enter your name"
+               required>
+
+        <!-- Register Number -->
+
+        <label>Register Number:</label>
+
+        <input type="text"
+               name="registerNo"
+               placeholder="Enter register number"
+               pattern="[A-Za-z0-9]+"
+               required>
+
+        <!-- Email -->
+
+        <label>Email:</label>
+
+        <input type="email"
+               name="email"
+               placeholder="Enter email"
+               required>
+
+        <!-- Graduation Batch -->
+
+        <label>Graduation Batch:</label>
+
+        <select name="batch" required>
+
+            <option value="">Select Batch</option>
+
+            <option value="2022">2022</option>
+
+            <option value="2023">2023</option>
+
+            <option value="2024">2024</option>
+
+            <option value="2025">2025</option>
+
+            <option value="2026">2026</option>
+
+        </select>
+
+        <!-- Current City -->
+
+        <label>Current City:</label><br><br>
+
+        <input type="radio"
+               name="city"
+               value="Coimbatore"
+               required> Coimbatore
+
+        <input type="radio"
+               name="city"
+               value="Chennai"> Chennai
+
+        <input type="radio"
+               name="city"
+               value="Bangalore"> Bangalore
+
+        <input type="radio"
+               name="city"
+               value="Other"> Other
+
+        <br><br>
+
+        <!-- Mentoring Availability -->
+
+        <label>Mentoring Availability:</label><br><br>
+
+        <input type="checkbox"
+               name="mentoring"
+               value="Career Guidance"> Career Guidance
+
+        <br>
+
+        <input type="checkbox"
+               name="mentoring"
+               value="Internship Guidance"> Internship Guidance
+
+        <br>
+
+        <input type="checkbox"
+               name="mentoring"
+               value="Project Guidance"> Project Guidance
+
+        <br><br>
+
+        <!-- Company Details -->
+
+        <label>Company Details:</label>
+
+        <textarea name="companyDetails"
+                  rows="4"
+                  placeholder="Enter company details"
+                  required></textarea>
+
+        <!-- Submit Button -->
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Eclipse files
+.metadata/
+.settings/
+
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# Server files
+Servers/
+
+# Build folders
+build/
+target/
+
+# Local environment files
+.env
